@@ -1,6 +1,6 @@
-// Lưu trang vào máy để dùng offline. Sau mỗi lần cập nhật tệp, tăng số phiên bản (v3 → v4…).
-const CACHE = 'english-by-noc-v3';
-const FILES = ['./', 'index.html', 'manifest.webmanifest', 'guide.json','icon-180.png','icon-192.png','icon-512.png','listening.json','stories.json','talk.json','think.json','topics.json','words-a1.json','words-a2.json','words-b1.json','words-b2.json','words-c1.json','words-c2.json','writing.json'];
+// Lưu trang vào máy để dùng offline. Sau mỗi lần cập nhật tệp, tăng số phiên bản (v5 → v6…).
+const CACHE = 'english-by-noc-v5';
+const FILES = ['./', 'index.html', 'manifest.webmanifest', 'audio.json','guide.json','icon-180.png','icon-192.png','icon-512.png','listening.json','stories.json','talk.json','tstories.json','think.json','topics.json','words-a1.json','words-a2.json','words-b1.json','words-b2.json','words-c1.json','words-c2.json','writing.json'];
 
 self.addEventListener('install', e => {
   // Tệp nào thiếu thì bỏ qua, không làm hỏng việc cài đặt.
@@ -20,6 +20,8 @@ self.addEventListener('fetch', e => {
   const url = new URL(req.url);
   const isFont = url.hostname === 'fonts.googleapis.com' || url.hostname === 'fonts.gstatic.com';
   if (url.origin !== location.origin && !isFont) return;
+  // File âm thanh lớn: tải thẳng từ mạng (không lưu offline).
+  if (url.pathname.endsWith('.mp3')) return;
   e.respondWith(
     fetch(req).then(res => {
       if (res && (res.ok || res.type === 'opaque')) { const copy = res.clone(); caches.open(CACHE).then(c => c.put(req, copy)); }
