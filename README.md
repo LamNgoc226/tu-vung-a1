@@ -1,31 +1,45 @@
-# Từ Vựng A1 – Học tiếng Anh song ngữ Anh – Việt
+# Learning English by Noc
 
-Trang web học tiếng Anh: 1.448 từ vựng trong 52 chủ đề, 26 câu chuyện, 15 hội thoại, 104 mẫu câu, 11 dạng câu hỏi, thẻ ghi nhớ, kiểm tra và phát âm.
+Trang web học tiếng Anh song ngữ Anh – Việt, gồm:
 
-## Các tệp
+- 5.208 từ vựng A1–C2, phân theo chủ đề và trình độ. Mỗi từ có phiên âm IPA, cách đọc gần đúng kiểu Việt, nghĩa, cách dùng và ví dụ.
+- Luyện viết: dịch Việt → Anh, máy tự chấm và chấp nhận từ đồng nghĩa.
+- Luyện nghe: nghe và trả lời câu hỏi, chép chính tả, kèm danh sách kênh YouTube.
+- Truyện, hội thoại, mẫu câu, cách đặt câu hỏi, thẻ ghi nhớ, kiểm tra.
 
-| Tệp | Bắt buộc? | Nội dung |
-|---|---|---|
-| `index.html` | **Có** | Toàn bộ trang web và dữ liệu (khoảng 590 KB) |
-| `sw.js` | Nên có | Cho phép dùng offline |
-| `manifest.webmanifest` | Nên có | Cho phép cài lên màn hình điện thoại |
-| `icons/` | Không bắt buộc | Biểu tượng khi cài trên Android |
-| `.nojekyll` | Không bắt buộc | Báo GitHub không xử lý thêm |
+## Đưa lên GitHub Pages
 
-Chỉ cần có `index.html` là trang đã chạy.
+Tất cả tệp nằm **ngay ngoài cùng**, không có thư mục con, nên chỉ cần chọn hết rồi kéo thả.
 
-## Bật GitHub Pages
+1. Mở repo trên GitHub → **Add file → Upload files**.
+2. Giải nén zip, mở thư mục vừa giải nén, chọn **tất cả tệp** (Ctrl + A) rồi kéo vào trang upload.
+3. Đợi tất cả tệp tải xong, rồi bấm **Commit changes**.
+4. **Settings → Pages**: Deploy from a branch → **main** → **/ (root)** → Save.
 
-Settings → Pages → Source: **Deploy from a branch** → Branch **main**, **/ (root)** → Save.
+**Kiểm tra:** trong repo phải thấy đủ 20 tệp (tệp ẩn `.nojekyll` có thể không hiện), trong đó có `words-a1.json` đến `words-c2.json`. Tệp `index.html` nặng khoảng 115 KB.
 
-Link: `https://<tên-tài-khoản>.github.io/<tên-repo>/`
+Nếu repo cũ còn thư mục `data` hoặc `icons`, có thể để nguyên, trang mới không dùng đến.
 
 ## Dùng trên iPhone
 
 Mở link bằng Safari → **Chia sẻ** → **Thêm vào MH chính**. Sau lần mở đầu có mạng, trang dùng được cả khi offline.
 
+## Các tệp
+
+| Tệp | Nội dung |
+|---|---|
+| `index.html` | Giao diện và chức năng |
+| `words-a1.json` … `words-c2.json` | Từ vựng theo trình độ |
+| `topics.json` | 53 chủ đề |
+| `writing.json` | Bài luyện viết và danh sách từ đồng nghĩa |
+| `listening.json` | Bài luyện nghe và kênh YouTube |
+| `stories.json`, `talk.json`, `guide.json`, `think.json` | Truyện, hội thoại, mẫu câu, câu hỏi, bài tư duy |
+| `sw.js`, `manifest.webmanifest`, `icon-*.png` | Cài lên màn hình, dùng offline |
+
 ## Lưu ý
 
-- Tiến độ học lưu trong trình duyệt của từng người, không đồng bộ giữa các máy.
+- Sau mỗi lần cập nhật tệp, mở `sw.js` và tăng số phiên bản (`english-by-noc-v3` → `v4`) để máy đã cài tải bản mới.
+- Tiến độ học lưu trong trình duyệt của từng người.
 - Phát âm dùng giọng đọc có sẵn trên thiết bị.
-- Mỗi lần thay `index.html` bằng bản mới, mở `sw.js` và tăng số phiên bản (`tu-vung-a1-v2` → `v3`).
+- Chủ đề của từ được phân loại tự động theo nghĩa tiếng Việt, nên có thể có vài chỗ chưa chuẩn.
+- Phần "đọc gần đúng" kiểu Việt chỉ để tham khảo; phiên âm IPA mới là chuẩn.

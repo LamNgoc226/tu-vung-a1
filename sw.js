@@ -1,20 +1,19 @@
-// Lưu trang vào máy để dùng offline. Sau mỗi lần sửa trang, tăng số phiên bản (v2 → v3…).
-const CACHE = 'tu-vung-a1-v2';
-const FILES = ['./', 'index.html', 'manifest.webmanifest', 'icons/icon-180.png', 'icons/icon-192.png', 'icons/icon-512.png'];
+// Lưu trang vào máy để dùng offline. Sau mỗi lần cập nhật tệp, tăng số phiên bản (v3 → v4…).
+const CACHE = 'english-by-noc-v3';
+const FILES = ['./', 'index.html', 'manifest.webmanifest', 'guide.json','icon-180.png','icon-192.png','icon-512.png','listening.json','stories.json','talk.json','think.json','topics.json','words-a1.json','words-a2.json','words-b1.json','words-b2.json','words-c1.json','words-c2.json','writing.json'];
 
 self.addEventListener('install', e => {
-  // Tệp nào thiếu (ví dụ chưa có thư mục icons) thì bỏ qua, không làm hỏng việc cài đặt.
+  // Tệp nào thiếu thì bỏ qua, không làm hỏng việc cài đặt.
   e.waitUntil(caches.open(CACHE)
     .then(c => Promise.all(FILES.map(f => c.add(f).catch(() => null))))
     .then(() => self.skipWaiting()));
 });
-
 self.addEventListener('activate', e => {
   e.waitUntil(caches.keys()
     .then(keys => Promise.all(keys.filter(k => k !== CACHE).map(k => caches.delete(k))))
     .then(() => self.clients.claim()));
 });
-
+// Có mạng: lấy bản mới rồi lưu lại. Mất mạng: dùng bản đã lưu.
 self.addEventListener('fetch', e => {
   const req = e.request;
   if (req.method !== 'GET') return;
