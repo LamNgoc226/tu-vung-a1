@@ -3,17 +3,37 @@
 Trang web học tiếng Anh song ngữ Anh – Việt, gồm:
 
 - **7.027 từ vựng A1–C2 chia theo 100 chủ đề nhỏ** (fruits, family, pets, airport, hotel, office…) trong 13 nhóm, có ô tìm chủ đề. Mỗi từ có phiên âm IPA, cách đọc gần đúng kiểu Việt, nghĩa, cách dùng, ví dụ và giọng đọc. Trong đó có 1.819 từ mới thêm ở bản này.
-- 238 truyện từ vựng theo chủ đề và trình độ; 46 truyện và 45 hội thoại theo tình huống.
+- **466 truyện từ vựng theo chủ đề và trình độ** (mọi chủ đề × trình độ đều có truyện, có giọng đọc); 46 truyện và 45 hội thoại theo tình huống.
+- **Ngữ pháp**: 163 bài, xếp theo mục lục của English Grammar in Use (145 unit), Destination B1, B2, C1 & C2; mỗi bài có giải thích song ngữ, ví dụ có âm thanh, lỗi hay gặp và **Practice zone** tự chấm 20–21 câu (tổng 3.267 câu: điền từ, chọn đáp án, sửa lỗi, viết lại câu, Key word transformation); unit Destination chia theo đề mục của sách; có Practice zone theo unit, theo cấp độ và theo chủ điểm.
+- **Từ vựng Destination**: 38 unit từ vựng (B1, B2, C1&C2) với 1.406 mục (topic vocabulary, phrasal verbs, collocations, idioms, word patterns) và 228 câu Word formation, mỗi unit có Practice zone 30 câu. Nội dung giải thích và bài tập tự biên soạn, không sao chép sách.
 - Hỏi – đáp, cách đặt câu hỏi, mẫu câu, tư duy tiếng Anh, thẻ ghi nhớ, kiểm tra.
 - **Luyện nghe** chia 2 cách:
   - *Theo chủ đề*: 44 bài theo nhóm chủ đề, có nghe & trả lời, chép chính tả, lời thoại song ngữ và phần **Ngữ pháp & thì** tô màu từng câu.
   - *Theo đề thi IELTS*: 3 đề đầy đủ (4 phần, 40 câu mỗi đề). Chế độ **luyện tập** cho nghe lại, xem đáp án kèm câu chứa đáp án và giải thích ngữ pháp; chế độ **thi thử** phát mỗi phần một lần, có 30 giây đọc câu hỏi, bấm giờ và quy ra band. Thêm 8 bài luyện từng Section.
+  - *Bài phát biểu nổi tiếng*: 20 bài (bối cảnh, từ vựng, câu hỏi định hướng, các bước shadowing, đề nói; mở video gốc trên YouTube).
 - **Luyện nói IELTS** chia 2 cách:
-  - *Theo chủ đề*: 20 chủ đề Part 1 (80 câu hỏi) và 10 thẻ đề Part 2 kèm 30 câu Part 3, có câu trả lời mẫu, từ vựng, ghi âm, chuyển giọng nói thành chữ và kiểm tra ngữ pháp.
+  - *Theo chủ đề*: 50 chủ đề Part 1 (200 câu hỏi) và 10 thẻ đề Part 2 kèm 30 câu Part 3, có câu trả lời mẫu, từ vựng, ghi âm, chuyển giọng nói thành chữ và kiểm tra ngữ pháp.
+  - *Theo tài liệu*: chủ đề Natural English for IELTS Speaking, 10 bộ từ vựng Speaking band 7.5+ (100 cụm từ có ví dụ, âm thanh, bài luyện).
   - *Theo đề thi*: 10 đề thi thử, giám khảo đọc câu hỏi, bấm giờ từng phần, ghi âm từng câu trả lời để nghe lại.
-- **Luyện viết**: dịch câu, viết đoạn, IELTS Task 1 (Academic/General) và Task 2, có nhận xét tự động, **kiểm tra lỗi ngữ pháp và thì phổ biến** và phân tích ngữ pháp bài mẫu.
+- **Luyện viết**: dịch câu, viết đoạn, IELTS Task 1 (Academic/General) và Task 2, **Collocation IELTS Writing** (10 chủ đề, 120 collocation có bài luyện), có nhận xét tự động, **kiểm tra lỗi ngữ pháp và thì phổ biến** và phân tích ngữ pháp bài mẫu.
 - Âm thanh đọc sẵn (giọng Anh-Anh tạo bằng máy).
 
+## Đưa lên GitHub Pages
+
+Tất cả tệp nằm **ngay ngoài cùng**, không có thư mục con, nên chỉ cần chọn hết rồi kéo thả.
+
+1. Mở repo trên GitHub → **Add file → Upload files**.
+2. Giải nén zip, chọn **tất cả tệp** (Ctrl + A) rồi kéo vào trang upload. Tệp trùng tên sẽ được thay bằng bản mới.
+3. Đợi tất cả tệp tải xong, rồi bấm **Commit changes**.
+4. **Settings → Pages**: Deploy from a branch → **main** → **/ (root)** → Save.
+
+GitHub chỉ nhận tối đa 100 tệp mỗi lần upload qua web và 25 MB mỗi tệp (tệp lớn nhất ở đây khoảng 13 MB). Nếu tải một lần bị chậm hoặc lỗi, hãy upload làm 2 đợt: đợt 1 các tệp không phải mp3, đợt 2 các tệp mp3.
+
+**Kiểm tra:** trong repo phải có `grammar.json`, `audio-tsn1.mp3`, `audio-tsn2.mp3`, `audio-sp3.mp3`, `audio-vb.mp3` (mới), và `index.html`, `sw.js`, `audio.json`, `speaking.json`, `writing.json`, `listening.json`, `tstories.json`, `topics.json` đã được thay bằng bản mới.
+
+## Dùng trên iPhone
+
+Mở link bằng Safari → **Chia sẻ** → **Thêm vào MH chính**. Sau lần mở đầu có mạng, trang dùng được cả khi offline (trừ âm thanh mp3 và chuyển giọng nói thành chữ).
 
 ## Các tệp
 
@@ -30,4 +50,11 @@ Trang web học tiếng Anh song ngữ Anh – Việt, gồm:
 | `audio.json`, `audio-*.mp3` | Âm thanh: từ vựng (a1–c2, n1–n2), câu, truyện, hội thoại, bài mẫu, đề IELTS (it) |
 | `sw.js`, `manifest.webmanifest`, `icon-*.png` | Cài lên màn hình, dùng offline |
 
+## Lưu ý
 
+- Đã tăng phiên bản trong `sw.js` lên `english-by-noc-v7` để máy đã cài tải bản mới.
+- Âm thanh từ vựng đã được tạo lại để sửa lỗi mất âm cuối (ví dụ "help", "a"). Trình phát cũng dừng theo vị trí phát thực tế nên không cắt cụt âm cuối trên điện thoại.
+- Bộ kiểm tra ngữ pháp làm theo quy tắc: bắt các lỗi phổ biến của người học (chia động từ, thì, mạo từ, danh từ không đếm được, giới từ, cấu trúc to V / V-ing…), không phát hiện được mọi lỗi.
+- Chuyển giọng nói thành chữ dùng tính năng có sẵn của trình duyệt (Chrome, Safari mới) và cần mạng.
+- Ghi âm cần quyền micro; bản ghi chỉ nằm trên máy bạn và mất khi tải lại trang.
+- Tiến độ học lưu trong trình duyệt của từng người.
