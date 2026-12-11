@@ -1,6 +1,6 @@
-// Lưu trang vào máy để dùng offline. Sau mỗi lần cập nhật tệp, tăng số phiên bản (v5 → v6…).
-const CACHE = 'english-by-noc-v5';
-const FILES = ['./', 'index.html', 'manifest.webmanifest', 'audio.json','guide.json','icon-180.png','icon-192.png','icon-512.png','listening.json','stories.json','talk.json','tstories.json','think.json','topics.json','words-a1.json','words-a2.json','words-b1.json','words-b2.json','words-c1.json','words-c2.json','writing.json'];
+// Lưu trang vào máy để dùng offline. Sau mỗi lần cập nhật tệp, tăng số phiên bản (v7 → v8…).
+const CACHE = 'english-by-noc-v7';
+const FILES = ['./', 'index.html', 'grammar.js', 'manifest.webmanifest', 'audio.json','guide.json','icon-180.png','icon-192.png','icon-512.png','listening.json','speaking.json','stories.json','talk.json','tstories.json','think.json','topics.json','words-a1.json','words-a2.json','words-b1.json','words-b2.json','words-c1.json','words-c2.json','writing.json'];
 
 self.addEventListener('install', e => {
   // Tệp nào thiếu thì bỏ qua, không làm hỏng việc cài đặt.
