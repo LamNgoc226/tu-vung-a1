@@ -18,22 +18,6 @@ Trang web học tiếng Anh song ngữ Anh – Việt, gồm:
 - **Luyện viết**: dịch câu, viết đoạn, IELTS Task 1 (Academic/General) và Task 2, **Collocation IELTS Writing** (10 chủ đề, 120 collocation có bài luyện), có nhận xét tự động, **kiểm tra lỗi ngữ pháp và thì phổ biến** và phân tích ngữ pháp bài mẫu.
 - Âm thanh đọc sẵn (giọng Anh-Anh tạo bằng máy).
 
-## Đưa lên GitHub Pages
-
-Tất cả tệp nằm **ngay ngoài cùng**, không có thư mục con, nên chỉ cần chọn hết rồi kéo thả.
-
-1. Mở repo trên GitHub → **Add file → Upload files**.
-2. Giải nén zip, chọn **tất cả tệp** (Ctrl + A) rồi kéo vào trang upload. Tệp trùng tên sẽ được thay bằng bản mới.
-3. Đợi tất cả tệp tải xong, rồi bấm **Commit changes**.
-4. **Settings → Pages**: Deploy from a branch → **main** → **/ (root)** → Save.
-
-GitHub chỉ nhận tối đa 100 tệp mỗi lần upload qua web và 25 MB mỗi tệp (tệp lớn nhất ở đây khoảng 13 MB). Nếu tải một lần bị chậm hoặc lỗi, hãy upload làm 2 đợt: đợt 1 các tệp không phải mp3, đợt 2 các tệp mp3.
-
-**Kiểm tra:** trong repo phải có `grammar.json`, `audio-tsn1.mp3`, `audio-tsn2.mp3`, `audio-sp3.mp3`, `audio-vb.mp3` (mới), và `index.html`, `sw.js`, `audio.json`, `speaking.json`, `writing.json`, `listening.json`, `tstories.json`, `topics.json` đã được thay bằng bản mới.
-
-## Dùng trên iPhone
-
-Mở link bằng Safari → **Chia sẻ** → **Thêm vào MH chính**. Sau lần mở đầu có mạng, trang dùng được cả khi offline (trừ âm thanh mp3 và chuyển giọng nói thành chữ).
 
 ## Các tệp
 
