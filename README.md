@@ -35,22 +35,3 @@ Trang web học tiếng Anh song ngữ Anh – Việt, gồm:
 | `audio.json`, `audio-*.mp3` | Âm thanh: từ vựng (a1–c2, n1–n2), câu, truyện, hội thoại, bài mẫu, đề IELTS (it) |
 | `sw.js`, `manifest.webmanifest`, `icon-*.png` | Cài lên màn hình, dùng offline |
 
-
-
-```
-rules_version = '2';
-service cloud.firestore {
-  match /databases/{database}/documents {
-    match /users/{uid}/{document=**} {
-      allow read, write: if request.auth != null && request.auth.uid == uid;
-    }
-  }
-}
-```
-
-6. **Project settings** (bánh răng) → **Your apps** → bấm biểu tượng Web `</>` → đặt tên → **Register app** → sao chép đối tượng `firebaseConfig`.
-7. Trên GitHub, mở tệp `firebase-config.js` → **Edit** → thay `null` bằng đối tượng vừa sao chép → **Commit changes**.
-
-Sau vài phút, trang sẽ có nút **☁️ Đăng nhập Google** trên thanh đầu trang. Đăng nhập cùng một tài khoản Google trên các thiết bị để dùng chung tiến độ. Lần đầu đăng nhập, tiến độ trên máy đó được gộp với tiến độ đã lưu (điểm lấy cao nhất, từ đã học được cộng dồn).
-
-Ghi chú: cấu hình web của Firebase không phải mật khẩu — bảo mật nằm ở Rules ở bước 5 và ở danh sách tên miền ở bước 3. Đăng nhập chỉ hoạt động trên trang GitHub Pages (tên miền đã thêm), không hoạt động trong bản xem trên claude.ai.
