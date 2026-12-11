@@ -18,6 +18,22 @@ Trang web học tiếng Anh song ngữ Anh – Việt, gồm:
 - **Luyện viết**: dịch câu, viết đoạn, IELTS Task 1 (Academic/General) và Task 2, **Collocation IELTS Writing** (10 chủ đề, 120 collocation có bài luyện), có nhận xét tự động, **kiểm tra lỗi ngữ pháp và thì phổ biến** và phân tích ngữ pháp bài mẫu.
 - Âm thanh đọc sẵn (giọng Anh-Anh tạo bằng máy).
 
+## Đưa lên GitHub Pages
+
+Tất cả tệp nằm **ngay ngoài cùng**, không có thư mục con, nên chỉ cần chọn hết rồi kéo thả.
+
+1. Mở repo trên GitHub → **Add file → Upload files**.
+2. Giải nén zip, chọn **tất cả tệp** (Ctrl + A) rồi kéo vào trang upload. Tệp trùng tên sẽ được thay bằng bản mới.
+3. Đợi tất cả tệp tải xong, rồi bấm **Commit changes**.
+4. **Settings → Pages**: Deploy from a branch → **main** → **/ (root)** → Save.
+
+GitHub chỉ nhận tối đa 100 tệp mỗi lần upload qua web và 25 MB mỗi tệp (tệp lớn nhất ở đây khoảng 13 MB). Nếu tải một lần bị chậm hoặc lỗi, hãy upload làm 2 đợt: đợt 1 các tệp không phải mp3, đợt 2 các tệp mp3.
+
+**Kiểm tra:** trong repo phải có `grammar.json`, `audio-tsn1.mp3`, `audio-tsn2.mp3`, `audio-sp3.mp3`, `audio-vb.mp3` (mới), và `index.html`, `sw.js`, `audio.json`, `speaking.json`, `writing.json`, `listening.json`, `tstories.json`, `topics.json` đã được thay bằng bản mới.
+
+## Dùng trên iPhone
+
+Mở link bằng Safari → **Chia sẻ** → **Thêm vào MH chính**. Sau lần mở đầu có mạng, trang dùng được cả khi offline (trừ âm thanh mp3 và chuyển giọng nói thành chữ).
 
 ## Các tệp
 
@@ -42,3 +58,32 @@ Trang web học tiếng Anh song ngữ Anh – Việt, gồm:
 - Chuyển giọng nói thành chữ dùng tính năng có sẵn của trình duyệt (Chrome, Safari mới) và cần mạng.
 - Ghi âm cần quyền micro; bản ghi chỉ nằm trên máy bạn và mất khi tải lại trang.
 - Tiến độ học lưu trong trình duyệt của từng người.
+
+
+## Đăng nhập Google để lưu tiến độ trên mọi thiết bị (tùy chọn)
+
+Trang dùng Firebase (gói miễn phí Spark) để đăng nhập Google và lưu tiến độ (từ đã học, lịch ôn, điểm Practice zone, cài đặt). Khi `firebase-config.js` để `null`, nút đăng nhập không hiện và trang chạy như cũ.
+
+1. Vào https://console.firebase.google.com → **Add project** (Create a project) → đặt tên → có thể tắt Google Analytics → Create.
+2. **Build → Authentication → Get started → Sign-in method → Google → Enable**, chọn email hỗ trợ → Save.
+3. **Authentication → Settings → Authorized domains → Add domain**: thêm `lamngoc226.github.io`.
+4. **Build → Firestore Database → Create database** → chọn vị trí (ví dụ `asia-southeast1`) → **Start in production mode** → Create.
+5. **Firestore Database → Rules**, thay toàn bộ bằng đoạn sau rồi bấm **Publish** (mỗi người chỉ đọc/ghi được dữ liệu của chính mình):
+
+```
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /users/{uid}/{document=**} {
+      allow read, write: if request.auth != null && request.auth.uid == uid;
+    }
+  }
+}
+```
+
+6. **Project settings** (bánh răng) → **Your apps** → bấm biểu tượng Web `</>` → đặt tên → **Register app** → sao chép đối tượng `firebaseConfig`.
+7. Trên GitHub, mở tệp `firebase-config.js` → **Edit** → thay `null` bằng đối tượng vừa sao chép → **Commit changes**.
+
+Sau vài phút, trang sẽ có nút **☁️ Đăng nhập Google** trên thanh đầu trang. Đăng nhập cùng một tài khoản Google trên các thiết bị để dùng chung tiến độ. Lần đầu đăng nhập, tiến độ trên máy đó được gộp với tiến độ đã lưu (điểm lấy cao nhất, từ đã học được cộng dồn).
+
+Ghi chú: cấu hình web của Firebase không phải mật khẩu — bảo mật nằm ở Rules ở bước 5 và ở danh sách tên miền ở bước 3. Đăng nhập chỉ hoạt động trên trang GitHub Pages (tên miền đã thêm), không hoạt động trong bản xem trên claude.ai.
